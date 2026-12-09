@@ -272,7 +272,7 @@ outputs/deep_penetration/tau23/mps/scatter_tau23/n8_w0002_tau23_T15_bond64_trunc
 outputs/deep_penetration/tau23/mps/scatter_tau23/n8_w0002_tau23_T15_counts.json,Experiment evidence,Sampled measurement counts for earlier compressed MPS bond/truncation probe,DP-23-SCAN
 outputs/deep_penetration/tau23/path_classes/tagged_tau23.json,Original classical result,"Records 60-digit path-class probabilities, first-hit rows and the frozen total.",outputs/deep_penetration/tau23/path_classes/tagged_tau23.py
 outputs/deep_penetration/tau23/path_classes/tagged_tau23.py,Classical verification,Independently propagates first-hit probabilities for three path-history classes.,outputs/deep_penetration/tau23/path_classes/tagged_tau23.json
-outputs/evidence_index.csv,Entry / release metadata,"223 result IDs; links input, returned observations and independent or embedded references.",README.md | outputs/README.md
+outputs/evidence_index.csv,Entry / release metadata,"Stable result IDs link inputs, returned observations and independent or embedded references.",README.md | outputs/README.md
 outputs/historical/README.md,Local usage / archive guide,Historical transport and estimator calculations,outputs/README.md
 outputs/historical/archived_validation/README.md,Local usage / archive guide,Weighted postprocessing of MPS detector counts,
 outputs/historical/archived_validation/archived_highbond_rare_response.csv,Experiment evidence,Recorded output for historical finite-MPS detector reach times conditional efficiency,HIST-DUCT-WEIGHTED-MPS
@@ -632,3 +632,6 @@ tools/run_offaxis_iqae.py,Scientific driver or replay,Generate adaptive counts b
 tools/verify_archived_comparisons.py,Scientific driver or replay,"Replay raw count batches; check all five slab settings and compiled resources, circuit identity, physical marginals and inverse checks.",
 tools/verify_history_ablation.py,Scientific driver or replay,Construct the scatter-register controls; validate the short circuits and compile the slab.,
 tools/verify_offaxis.py,Scientific driver or replay,Evolve the five-step off-axis duct and validate its joint states and detector marker.,
+tools/compile_resource_scaling.py,Scientific driver,Build and compile the fixed-geometry step scan and three-step x-width scan.,outputs/circuit_resources/README.md
+outputs/circuit_resources/scaling/protocol.json,Circuit resource protocol,"Records the inputs, scan settings, software identity and checks for the forward-circuit compilations.",outputs/circuit_resources/README.md
+outputs/circuit_resources/scaling/resources.csv,Circuit resource measurements,"One row per unique geometry, step count and profile, with logical resources and compiled circuit fingerprint.",RES-SCALING-STEPS | RES-SCALING-XBITS

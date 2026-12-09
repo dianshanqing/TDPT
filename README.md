@@ -129,3 +129,7 @@ python -B tools/verify_archived_comparisons.py
 python -B tools/replay_short_iqae.py outputs/amplitude_estimation/tau19_two_cell/iqae_sparse_complete_20261117_124813_443bf938/result.json
 ```
 
+
+## Transport length and circuit width
+
+Version 2.0.3 adds [two logical resource scans](outputs/circuit_resources/README.md#transport-length-and-coordinate-width) of the eight-cell slab. The first varies transport length across five history and control implementations. The second varies the number of x-coordinate bits at three transport steps. The [measurements](outputs/circuit_resources/scaling/resources.csv) report unmarked forward circuits compiled to the same gate basis as the archived 15-step comparison.
